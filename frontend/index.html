@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lumen · AI Study</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%2317181a'/><path d='M10 8v16h12' stroke='%23c9a85c' stroke-width='3' fill='none' stroke-linecap='round'/></svg>" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <span class="brand-mark">L</span>
+        <span class="brand-name">Lumen <small>Study</small></span>
+      </div>
+
+      <button class="btn btn-gold btn-block" id="newChatBtn" type="button">
+        <span data-icon="plus"></span> New Chat
+      </button>
+
+      <nav class="nav" id="nav">
+        <a href="#/dashboard" data-view="dashboard"><span data-icon="dashboard"></span>Dashboard</a>
+        <a href="#/upload" data-view="upload"><span data-icon="upload"></span>Upload PDF</a>
+        <a href="#/documents" data-view="documents"><span data-icon="docs"></span>My Documents</a>
+        <a href="#/notes" data-view="notes"><span data-icon="notes"></span>AI Notes</a>
+        <a href="#/practice" data-view="practice"><span data-icon="practice"></span>Practice</a>
+        <a href="#/history" data-view="history"><span data-icon="history"></span>Chat History</a>
+        <a href="#/settings" data-view="settings"><span data-icon="settings"></span>Settings</a>
+      </nav>
+
+      <div class="sidebar-section">
+        <div class="sidebar-label">Recent chats</div>
+        <div id="recentChats" class="recent-chats"></div>
+      </div>
+
+      <div class="sidebar-footer" id="providerBadge"></div>
+    </aside>
+
+    <div class="backdrop" id="backdrop"></div>
+
+    <div class="main-wrap">
+      <header class="topbar">
+        <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Open menu"><span data-icon="menu"></span></button>
+        <h1 id="pageTitle">Dashboard</h1>
+      </header>
+      <main id="main" class="main" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+
+  <div class="modal" id="modal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <h3 id="modalTitle"></h3>
+      <div id="modalBody"></div>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" id="modalCancel" type="button">Cancel</button>
+        <button class="btn btn-gold" id="modalOk" type="button">OK</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

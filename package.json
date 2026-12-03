@@ -1,0 +1,19 @@
+{
+  "name": "ai-study-app",
+  "version": "1.0.0",
+  "description": "AI PDF study notes and voice practice app (Node.js + Express + vanilla JS)",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node --watch backend/server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "multer": "^1.4.5-lts.1",
+    "pdfjs-dist": "^4.10.38"
+  }
+}
